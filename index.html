@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Tic Tac Toe - SkillCraft Task 03</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <div class="container">
+    <div class="card">
+
+      <h1 class="title">❌ TIC TAC TOE ⭕</h1>
+      <p class="subtitle">SkillCraft Technology - Task 03</p>
+
+      <!-- Player Input -->
+      <div class="player-input">
+        <input type="text" id="playerX" placeholder="Enter Player X Name" />
+        <input type="text" id="playerO" placeholder="Enter Player O Name" />
+      </div>
+
+      <!-- Mode Select -->
+      <div class="mode-box">
+        <label>
+          <input type="radio" name="mode" value="pvp" checked />
+          Player vs Player
+        </label>
+        <label>
+          <input type="radio" name="mode" value="ai" />
+          Player vs Computer 🤖
+        </label>
+      </div>
+
+      <!-- Scoreboard -->
+      <div class="scoreboard">
+        <div class="score x">
+          <p id="xName">X Wins</p>
+          <h2 id="xWins">0</h2>
+        </div>
+
+        <div class="score draw">
+          <p>Draw</p>
+          <h2 id="draws">0</h2>
+        </div>
+
+        <div class="score o">
+          <p id="oName">O Wins</p>
+          <h2 id="oWins">0</h2>
+        </div>
+      </div>
+
+      <!-- Status -->
+      <div class="status" id="statusText">Player X Turn</div>
+
+      <!-- Board -->
+      <div class="board" id="board">
+        <button class="cell" data-index="0"></button>
+        <button class="cell" data-index="1"></button>
+        <button class="cell" data-index="2"></button>
+        <button class="cell" data-index="3"></button>
+        <button class="cell" data-index="4"></button>
+        <button class="cell" data-index="5"></button>
+        <button class="cell" data-index="6"></button>
+        <button class="cell" data-index="7"></button>
+        <button class="cell" data-index="8"></button>
+      </div>
+
+      <!-- Buttons -->
+      <div class="btns">
+        <button class="btn restart" id="restartBtn">New Game</button>
+        <button class="btn reset" id="resetScoreBtn">Reset Score</button>
+      </div>
+
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
